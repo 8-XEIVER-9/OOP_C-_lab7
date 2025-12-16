@@ -1,0 +1,9 @@
+build/
+.vscode/
+.idea/
+*.exe
+*.o
+*.a
+log.txt
+dungeon.txt
+.DS_Store
